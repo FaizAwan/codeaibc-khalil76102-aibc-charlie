@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CloudiSchool — School Management System Demo</title>
+<meta name="description" content="CloudiSchool demo: a complete school management system front end with students, attendance, fees, exams and results. Runs entirely in your browser.">
+<link rel="canonical" href="./index.html">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="CloudiSchool — School Management System">
+<meta property="og:description" content="Students, classes, attendance, fees, exams and results — a full demo that opens in your browser.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"CloudiSchool","applicationCategory":"EducationalApplication","operatingSystem":"Web","description":"School management system demo covering students, attendance, fees, exams and results.","offers":{"@type":"Offer","price":"6000","priceCurrency":"PKR"}}
+</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/">CloudiSchool</a>
+    <nav class="public-nav" id="publicNav" aria-label="Public pages"></nav>
+    <div class="header-actions">
+      <button type="button" class="btn btn-accent" id="dynamicBtn">Do you want to make this DYNAMIC?</button>
+      <a class="btn btn-primary" href="#/login" id="loginLink">Login</a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="sidebar">Menu</button>
+    </div>
+  </div>
+</header>
+<div class="layout" id="layout">
+  <aside class="sidebar" id="sidebar" aria-label="Application navigation"></aside>
+  <main id="main" class="main-area" tabindex="-1"></main>
+</div>
+<footer class="site-footer" id="siteFooter"></footer>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<div id="modalRoot"></div>
+<script src="js/data.js"></script>
+<script src="js/seed.js"></script>
+<script src="js/modules.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

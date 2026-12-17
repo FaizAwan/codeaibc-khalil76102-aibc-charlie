@@ -99,11 +99,6 @@ img { max-width: 100%; height: auto; }
   .main-area { padding: 28px 28px 56px; }
 }
 
-/* Module page heading (title + Add new + Print report) */
-.page-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 6px; }
-.page-head h1 { margin: 0; flex: 1 1 auto; min-width: 200px; }
-.page-head .btn { flex: 0 0 auto; }
-
 /* Cards, KPIs */
 .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow); padding: 18px; margin-bottom: 16px; }
 .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 16px 0; }

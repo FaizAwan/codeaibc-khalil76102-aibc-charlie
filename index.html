@@ -10,6 +10,7 @@
 <meta property="og:title" content="CloudiSchool — School Management System">
 <meta property="og:description" content="Students, classes, attendance, fees, exams and results — a full demo that opens in your browser.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="./index.html">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"CloudiSchool","applicationCategory":"EducationalApplication","operatingSystem":"Web","description":"School management system demo covering students, attendance, fees, exams and results.","offers":{"@type":"Offer","price":"6000","priceCurrency":"PKR"}}
@@ -17,7 +18,9 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to main content</a>
+<!-- Skip link: must NOT change location.hash, or the hash router shows "Not found".
+     So we prevent the default jump and move focus to #main directly. -->
+<a class="skip-link" href="#main" onclick="event.preventDefault();document.getElementById('main').focus();">Skip to main content</a>
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="#/">CloudiSchool</a>
